@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+
+build/
+dist/
+*.spec.bak
+
+*.egg-info/
+*.egg
+
+.venv/
+venv/
+env/
+
+*.log
+
+# Test / diagnostic files
+test_*.py
+test_*.pdf
+diagnose_pdf.py
+*_diag.pdf
+
+# Compressed output
+compressed/
